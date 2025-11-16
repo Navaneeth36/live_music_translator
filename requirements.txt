@@ -1,0 +1,7 @@
+streamlit
+pyaudio
+numpy
+openai-whisper
+transformers
+torch
+sentencepiece

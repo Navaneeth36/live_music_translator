@@ -1,0 +1,17 @@
+# Python environment and compiled files
+__pycache__/
+*.pyc
+env/
+venv/
+.pytest_cache/
+
+# Whisper model files (large, downloaded locally)
+models/
+*.pt  # PyTorch model files
+
+# Streamlit-specific files
+.streamlit/
+
+# Operating system files
+.DS_Store
+Thumbs.db
